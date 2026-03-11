@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Mona",
+        "age": "20",
+        "score": "92",
+        "city": "Mansoura"
+    },
+    {
+        "name": "Ali",
+        "age": "22",
+        "score": "90",
+        "city": "Cairo"
+    },
+    {
+        "name": "Omar",
+        "age": "23",
+        "score": "88",
+        "city": "Alexandria"
+    },
+    {
+        "name": "Sara",
+        "age": "21",
+        "score": "85",
+        "city": "Giza"
+    },
+    {
+        "name": "Youssef",
+        "age": "24",
+        "score": "80",
+        "city": "Asyut"
+    }
+]
